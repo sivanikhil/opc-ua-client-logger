@@ -1,0 +1,20 @@
+Setup Instructions:
+
+1. Install Python 3.10 or above
+ 
+2. Open the project folder in VS Code
+
+3. Install required libraries:
+   pip install -r opcua_client/requirements.txt
+
+4. Start OPC UA Server:
+   cd opcua_server
+   python opcua_server.py
+
+5. Open a new terminal and start OPC UA Client:
+   cd opcua_client
+   python opcua_client.py
+
+6. The client reads 10 tags every minute
+
+7. Hourly CSV files are generated in output_logs folder
